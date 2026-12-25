@@ -1,0 +1,5 @@
+Read AGENTS.md first.
+1. Edit only files required for the current task; list incidental findings separately instead of refactoring silently.
+2. Two-Strike Rule: if 2 consecutive edits fail to fix a bug, STOP editing code and switch to diagnosis mode (facts, hypotheses, minimal discriminating check).
+3. Never weaken tests, never commit secrets, and always verify changes with real commands and git diff before claiming done.
+(Template from https://vibesmena.ru/guides/agents-md/)

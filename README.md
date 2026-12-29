@@ -1,19 +1,19 @@
 # Vibesmena Weekend Starter Template
 
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-GitHub-2ea44f?style=for-the-badge)](https://github.com/skarndb/vibesmena-starter/generate)
-[![Guides](https://img.shields.io/badge/38%20Guides-vibesmena.ru-5420bf?style=for-the-badge)](https://vibesmena.ru/en/)
+[![Guides](https://img.shields.io/badge/38%20Guides-vibesmena.ru-5420bf?style=for-the-badge)](https://vibesmena.ru/en/?ref=gh_starter)
 
 Minimal, framework-agnostic **GitHub Template Repository** for solo builders, pairs, and 3-5 person weekend teams shipping AI-assisted projects with **Cursor, Claude Code, OpenAI Codex, Windsurf, or Gemini**.
 
-Click **Use this template** above to start your next pet project with guardrails already in place—no broken merges, no rage-coding loops, no bloated first versions.
+Click **Use this template** and fill in the first section of `MVP.md`. Pick one action you can show someone in a minute.
 
 ## What's Inside
 
-- [`AGENTS.md`](AGENTS.md) — Shared rules, build/test commands, file ownership boundaries, and verification checklist read by Codex, Cursor, Claude Code, and Windsurf ([guide](https://vibesmena.ru/guides/agents-md/)).
+- [`AGENTS.md`](AGENTS.md) — Shared rules, build/test commands, file ownership boundaries, and verification checklist read by Codex, Cursor, Claude Code, and Windsurf ([guide](https://vibesmena.ru/guides/agents-md/?ref=gh_starter)).
 - [`CLAUDE.md`](CLAUDE.md) — Thin pointer delegating to `AGENTS.md` as the single source of truth.
 - [`.cursor/rules/vibe-coding-guardrails.mdc`](.cursor/rules/vibe-coding-guardrails.mdc) + [`.cursorrules`](.cursorrules) — Modern Cursor Project Rules stopping speculative fix loops after 2 failed attempts and enforcing diff hygiene.
-- [`MVP.md`](MVP.md) — One-page Core vs. Deferred scope template for shipping a working v1 in 4-6 hours ([guide](https://vibesmena.ru/guides/mvp-vecher/)).
-- [`HANDOFF.md`](HANDOFF.md) — Compact 6-line template for handing a branch to a coding partner or starting a fresh AI chat cleanly ([guide](https://vibesmena.ru/guides/novyj-chat/)).
+- [`MVP.md`](MVP.md) — One-page Core vs. Deferred scope template for shipping a working v1 in 4-6 hours ([guide](https://vibesmena.ru/guides/mvp-vecher/?ref=gh_starter)).
+- [`HANDOFF.md`](HANDOFF.md) — Compact 6-line template for handing a branch to a coding partner or starting a fresh AI chat cleanly ([guide](https://vibesmena.ru/guides/novyj-chat/?ref=gh_starter)).
 
 ## Quick 3-Minute Setup
 
@@ -24,7 +24,9 @@ Click **Use this template** above to start your next pet project with guardrails
 
 ## Need a Coding Partner for the Weekend?
 
-Find a 1-on-1 partner or random 3+ person mini-team for free in Telegram: **[@VibechangeBot](https://t.me/VibechangeBot)** ([vibesmena.ru](https://vibesmena.ru/) · [English overview](https://vibesmena.ru/en/)).
+Try a [movie-night poll](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/?ref=gh_starter#cinema) from the 12 weekend ideas in Russian. One person builds the ballot. The other tests what happens if every movie gets vetoed.
+
+[Find a Russian-speaking partner on Telegram](https://t.me/VibechangeBot?start=gh_starter) or join a random group of 3–5 people. Matching is free. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and meet others. [How matching works](https://vibesmena.ru/en/?ref=gh_starter).
 
 - Companion Agent Skills: [skarndb/vibesmena-skills](https://github.com/skarndb/vibesmena-skills)
 - Companion MCP Server: [skarndb/vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp)

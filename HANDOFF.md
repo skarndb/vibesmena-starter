@@ -1,6 +1,6 @@
 # Handoff Note (Fresh Chat / Partner Transfer)
 
-> Guide: https://vibesmena.ru/guides/novyj-chat/
+> Guide: https://vibesmena.ru/guides/novyj-chat/?ref=gh_starter
 
 - **Branch / Last good commit:** `main` (`<sha>`)
 - **Current goal:** ...

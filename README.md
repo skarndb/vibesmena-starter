@@ -14,11 +14,13 @@ Click **Use this template** and fill in the first section of `MVP.md`. Pick one 
 - [`.cursor/rules/vibe-coding-guardrails.mdc`](.cursor/rules/vibe-coding-guardrails.mdc) + [`.cursorrules`](.cursorrules) — Modern Cursor Project Rules stopping speculative fix loops after 2 failed attempts and enforcing diff hygiene.
 - [`MVP.md`](MVP.md) — One-page Core vs. Deferred scope template for shipping a working v1 in 4-6 hours ([guide](https://vibesmena.ru/guides/mvp-vecher/?ref=gh_starter)).
 - [`HANDOFF.md`](HANDOFF.md) — Compact 6-line template for handing a branch to a coding partner or starting a fresh AI chat cleanly ([guide](https://vibesmena.ru/guides/novyj-chat/?ref=gh_starter)).
+- [`TEAM.md`](TEAM.md) — One-page pair/trio kickoff sheet: non-overlapping file ownership, 60-minute schedule, and <= 240-char partner intro templates ([guide](https://vibesmena.ru/guides/naparnik/?ref=gh_starter)).
+- [`.github/ISSUE_TEMPLATE/pair-task.md`](.github/ISSUE_TEMPLATE/pair-task.md) — Ready-to-use GitHub issue template for splitting weekend tasks without merge conflicts.
 
 ## Quick 3-Minute Setup
 
 1. Click **Use this template → Create a new repository**.
-2. Fill in `MVP.md` (1 core flow, explicit "do not build yet" list, #1 technical risk).
+2. Fill in `MVP.md` (1 core flow, explicit "do not build yet" list, #1 technical risk) and `TEAM.md` (roles and first-hour plan if building in a pair or trio).
 3. Update the `Commands` and `File Ownership` sections in `AGENTS.md`.
 4. Start coding in pairs or mini-teams—one owner per file, verify every step before moving on.
 

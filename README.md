@@ -1,7 +1,7 @@
 # Vibesmena Weekend Starter Template
 
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-GitHub-2ea44f?style=for-the-badge)](https://github.com/skarndb/vibesmena-starter/generate)
-[![Guides](https://img.shields.io/badge/38%20Guides-vibesmena.ru-5420bf?style=for-the-badge)](https://vibesmena.ru/en/?ref=gh_starter)
+[![Guides](https://img.shields.io/badge/Guides-vibesmena.ru-5420bf?style=for-the-badge)](https://vibesmena.ru/en/?ref=gh_starter)
 
 Minimal, framework-agnostic **GitHub Template Repository** for solo builders, pairs, and 3-5 person weekend teams shipping AI-assisted projects with **Cursor, Claude Code, OpenAI Codex, Windsurf, or Gemini**.
 
@@ -29,6 +29,16 @@ Click **Use this template** and fill in the first section of `MVP.md`. Pick one 
 Try a [movie-night poll](https://vibesmena.ru/guides/idei-pet-proektov-s-ii/?ref=gh_starter#cinema) from the 12 weekend ideas in Russian. One person builds the ballot. The other tests what happens if every movie gets vetoed.
 
 [Find a Russian-speaking partner on Telegram](https://t.me/VibechangeBot?start=gh_starter) or join a random group of 3–5 people. Matching is free. Join the [Vibesmena channel](https://t.me/vibesmena) to publish a profile and meet others. [How matching works](https://vibesmena.ru/en/?ref=gh_starter).
+
+### Первый час с напарником
+
+Откройте [TEAM.md](TEAM.md). Один пишет тест для калькулятора, второй решает, что показать при делении на ноль. Через 50 минут поменяйтесь местами и проверьте, сможет ли каждый объяснить исправление.
+
+- [Найти напарника для учёбы](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/?ref=gh_starter)
+- [Договориться о ролях на хакатоне](https://vibesmena.ru/guides/komanda-na-hakaton/?ref=gh_starter)
+- [Скачать шаблоны анкет и план на час в PDF](https://vibesmena.ru/guides/naparnik/komanda-dlya-pet-proekta.pdf)
+
+## Related tools
 
 - Companion Agent Skills: [skarndb/vibesmena-skills](https://github.com/skarndb/vibesmena-skills)
 - Companion MCP Server: [skarndb/vibesmena-mcp](https://github.com/skarndb/vibesmena-mcp)

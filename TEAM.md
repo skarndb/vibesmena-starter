@@ -19,7 +19,14 @@
 
 ## Looking for a Partner? (<= 240-char Intro Templates)
 
-Copy one template, replace the details, and post it in your hackathon chat or paste into [@VibechangeBot](https://t.me/VibechangeBot?start=gh_starter_team) (free Russian-speaking partner or 3–5 person group matching; requires subscribing to [@vibesmena](https://t.me/vibesmena); does not replace official hackathon registration):
+Pick an example, replace the details and check that the final text fits 240 characters. Leave out personal contact details. If you want to share it, use your team chat or [@VibechangeBot](https://t.me/VibechangeBot?start=gh_starter_team). Matching is free. Join [@vibesmena](https://t.me/vibesmena) to publish a profile and meet other builders. Register separately with the event organizer for a hackathon.
 
 - **Have an idea:** `Хочу собрать с ИИ [короткая идея] за выходные. Возьму на себя [моя часть]. Ищу напарника для [вторая часть]. Свободен [день, время и часовой пояс].`
 - **Want to join:** `Ищу команду для пет-проекта с ИИ. Могу проверить интерфейс на телефоне, описать баги и помочь с [чем ещё]. На выходных есть час в [время и часовой пояс].`
+- **Study buddy** — `Учу JavaScript. В субботу с 14 до 15 по Москве предлагаю починить калькулятор. Напишу тест на деление на ноль. Кто возьмёт сообщение об ошибке? Потом поменяемся ролями.`
+
+## A check for your first hour
+
+In a [study session](https://vibesmena.ru/guides/naparnik-dlya-obucheniya/?ref=gh_starter_team), write the expected result before you start. For the calculator, try `6 / 0` and then `6 / 2`. Can your partner get a clear error followed by `3` without reloading? Swap roles and repeat without hints.
+
+For a [hackathon](https://vibesmena.ru/guides/komanda-na-hakaton/?ref=gh_starter_team), name one person to check the event rules and submit the demo. Write down the deadline and time zone before you split the work.

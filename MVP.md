@@ -1,6 +1,6 @@
 # MVP Scope (One-Evening / Weekend Contract)
 
-> Guide: https://vibesmena.ru/guides/mvp-vecher/
+> Guide: https://vibesmena.ru/guides/mvp-vecher/?ref=gh_starter
 
 ## Single Core Flow (60-Second Demo)
 Describe the ONE action a user completes from start to finish:
